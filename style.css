@@ -1,0 +1,204 @@
+/* ===== Google Font ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:#F8FAFC;
+min-height:100vh;
+
+}
+
+/* ======================== */
+
+.container{
+
+    display:flex;
+    min-height:100vh;
+
+}
+
+/* ===== Sidebar ===== */
+
+.sidebar{
+
+    width:220px;
+    background:#111827;
+    color:white;
+    padding:30px 20px;
+
+}
+
+.sidebar h2{
+
+    margin-bottom:40px;
+    text-align:center;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+.sidebar li{
+
+    padding:15px;
+    border-radius:25px;
+    margin-bottom:15px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.sidebar li:hover{
+
+    background:#5661f6;
+
+}
+
+.active{
+
+    background:#5661f6;
+
+}
+
+/* ===== Main ===== */
+
+.main{
+
+    flex:1;
+    padding:45px;
+
+}
+
+.main h1{
+
+font-size:42px;
+font-weight:700;
+color:#111827;
+margin-bottom:12px;
+
+}
+
+.main p{
+
+    color:#666;
+    margin-bottom:25px;
+
+}
+
+/* ===== Textarea ===== */
+
+textarea{
+width:100%;
+height:70px;
+padding:20px;
+border:1px solid #E5E7EB;
+border-radius:16px;
+font-size:16px;
+
+}
+
+
+/* ===== Button ===== */
+button{
+
+background:linear-gradient(135deg,#4F46E5,#06B6D4);
+color:white;
+border:none;
+padding:15px 35px;
+font-size:16px;
+font-weight:600;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 10px 25px rgba(79,70,229,.25);
+
+}
+
+button:hover{
+
+transform:translateY(-2px);
+box-shadow:0 18px 35px rgba(79,70,229,.35);
+
+}
+
+/* ===== Cards ===== */
+
+.results{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+
+}
+
+.card{
+
+padding:18px;
+min-height:170px;
+border-radius:16px;
+
+}
+
+.card h3{
+
+margin-bottom:12px;
+font-size:20px;
+font-weight:600;
+color:#4F46E5;
+
+}
+
+.card p{
+
+color:#475569;
+font-size:15px;
+line-height:1.7;
+
+}
+.card{
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+/* ===== Responsive ===== */
+
+@media(max-width:900px){
+
+.container{
+
+    flex-direction:column;
+
+}
+
+.sidebar{
+
+    width:100%;
+
+}
+
+.main{
+
+    padding:35px;
+
+}
+
+}
